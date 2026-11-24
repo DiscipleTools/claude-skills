@@ -1,0 +1,12 @@
+{
+  "name": "dt",
+  "description": "Release, retire and security-review the Disciple.Tools theme and plugins.",
+  "author": {
+    "name": "Disciple.Tools",
+    "url": "https://github.com/DiscipleTools"
+  },
+  "homepage": "https://github.com/DiscipleTools/claude-skills",
+  "repository": "https://github.com/DiscipleTools/claude-skills",
+  "license": "GPL-2.0-or-later",
+  "keywords": ["disciple-tools", "wordpress", "release", "security-review"]
+}
