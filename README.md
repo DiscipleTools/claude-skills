@@ -11,6 +11,7 @@ This repo is a Claude Code plugin marketplace (`disciple-tools`) with one plugin
 | `/dt:theme-release` | Release the theme: bump the version, commit, tag, push, merge back to `develop`, update the version-control JSON, and publish release notes. |
 | `/dt:plugin-release` | Release a plugin: bump the version, commit, tag, push, and publish release notes. |
 | `/dt:plugin-retire <plugin>` | Retire a plugin whose features moved into the theme: ship a final release that loads nothing, mark the README deprecated, and archive the repo. |
+| `/dt:plugin-template-sync [plugin]` | Compare a plugin with the current plugin starter template, list the template updates it's missing with a recommendation for each, then apply the ones you pick on a branch, one commit each. |
 | `/dt:plugin-review <plugin>` | Security-review a plugin with several independent reviewers, merge the findings, verify them on a local dev site, then fix them one commit at a time. |
 | `/dt:security-review` | The D.T security playbook (auth wall, model-layer permissions, magic links, site links, false-positive traps). `plugin-review` builds on it, and it also works on its own. |
 
